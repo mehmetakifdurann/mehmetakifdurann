@@ -69,10 +69,10 @@ Lead @ Google Developer Groups on Campus Başkent
 
 ### 📈 Contribution Activity
 
-<!-- GitHub's mobile view hides the contribution calendar; this SVG is regenerated daily by .github/workflows/snake.yml -->
+<!-- GitHub's mobile view hides the contribution calendar; this SVG is regenerated daily by .github/workflows/contributions.yml -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehmetakifdurann/mehmetakifdurann/output/github-contribution-grid-snake-dark.svg" />
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/mehmetakifdurann/mehmetakifdurann/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mehmetakifdurann/mehmetakifdurann/output/contributions-dark.svg" />
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/mehmetakifdurann/mehmetakifdurann/output/contributions.svg" />
 </picture>
 
 ### 📫 Contact
