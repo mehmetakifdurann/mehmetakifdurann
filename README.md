@@ -14,14 +14,14 @@ Lead @ Google Developer Groups on Campus Başkent
 
 ---
 
-### 👨‍💻 About Me
+### About Me
 
-- 🎓 Computer Engineering @ Başkent University (graduating Jan 2027)
-- 💼 Previously: IT Intern @ 4S Information Technologies · R&D Intern @ Feed Protocol (blockchain, ZK proofs, VRFs)
-- 🌱 Currently building: **TusKorteks** (mobile study app) and **Goldish** (real-time trading engine)
-- 🤝 Open to software engineering roles, internships and collaborations
+-  Computer Engineering @ Başkent University (graduating Jan 2027)
+-  Previously: IT Intern @ 4S Information Technologies · R&D Intern @ Feed Protocol (blockchain, ZK proofs, VRFs)
+-  Currently building: **TusKorteks** (mobile study app) and **Goldish** (real-time trading engine)
+-  Open to software engineering roles, internships and collaborations
 
-### 🚀 Recent Projects
+###  Recent Projects
 
 | Project | Description | Tech |
 |---|---|---|
