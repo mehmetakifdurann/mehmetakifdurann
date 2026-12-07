@@ -18,7 +18,7 @@ Lead @ Google Developer Groups on Campus Başkent
 
 -  Computer Engineering @ Başkent University (graduating Jan 2027)
 -  Previously: IT Intern @ 4S Information Technologies · R&D Intern @ Feed Protocol (blockchain, ZK proofs, VRFs)
--  Currently building: **TUSlook** (mobile study app) and **Goldish** (real-time trading engine), **Baskent University Lecture, Classroom and Rezervation System**
+-  Currently building: **TUSlook** (mobile study app) and **Goldish** (real-time trading engine), **Baskent University Lecture, Classroom and Reservation System**
 -  Open to software engineering roles, internships and collaborations
 
 ###  Recent Projects
