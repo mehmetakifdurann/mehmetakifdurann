@@ -2,7 +2,7 @@
 
 <p align="center">
 Computer Engineering senior @ Başkent University, Ankara · Building backend systems & data-driven software<br/>
-Lead @ Google Developer Groups on Campus Başkent
+ex lead @ Google Developer Groups on Campus Başkent
 </p>
 
 <p align="center">
