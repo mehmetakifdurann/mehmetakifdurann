@@ -25,7 +25,7 @@ Lead @ Google Developer Groups on Campus Başkent
 
 | Project | Description | Tech |
 |---|---|---|
-| **TUSlook** · 2026 | Mobile study companion for medical residency (TUS) candidates: progress tracking, practice questions, a 2,000-term medical Latin dictionary, leaderboards across 127 faculties | React Native, Supabase, PostgreSQL, Docker, GitHub Actions |
+| **TUSlook** · 2026 | Mobile study companion for medical residency (TUS) candidates: progress tracking, practice questions, a 10.000-term medical Latin dictionary, leaderboards across 127 faculties | React Native, Supabase, PostgreSQL, Docker, GitHub Actions |
 | **Goldish** · 2026 | Real-time spot paper trading engine: WebSocket market data, EMA/Donchian/Keltner trend strategies, ATR stops, risk caps, Telegram reporting | Python, WebSocket, SQLite, Docker Compose |
 | **Parking Space Detector** · 2026 | Classical computer vision pipeline that detects parking spaces from overhead images, no GPU or training data needed | Python, OpenCV |
 | **Human Activity Recognition** · 2026 | ML benchmark on 1.59M+ smart-home sensor records (37 activities) with leak-free chronological splits | Python, Pandas, Scikit-learn |
